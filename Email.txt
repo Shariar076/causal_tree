@@ -1,0 +1,48 @@
+Hi Prof. Park,
+
+I have completed task 1-2 where I have annotated the data using the 2 conditions (using LLM Qwen-2.5-7B). I have documented the prompt I used for this and some examples in task_1-2_details.md. Here are the aggregated results:
+
+|   A |   count |
+|----:|--------:|
+|   0 |    1465 |
+|   1 |     651 |
+
+|   cognitive_L5 |   count |
+|---------------:|--------:|
+|              1 |      56 |
+|              2 |    1225 |
+|              3 |     808 |
+|              4 |      29 |
+
+
+|   cognitive_L2 |   count |
+|---------------:|--------:|
+|     High (4,5) |     837 |
+|  Low (1, 2, 3) |    1281 |
+
+For task 3, I prompted ChatGPT to provide candidate omitted confounding factors. It provided the following candidates (U): 
+
+- financial_strain
+- employment_stability
+- baseline_health
+- exercise
+- diet
+- sleep_quality
+- substance_use
+- stress_level
+- coping_planning
+- caregiving_burden
+- access_to_care
+
+However, these did not capture meaningful omitted confounding for cardiovascular health (Y) in this dataset.
+
+
+1. Using the existing columns("age", "female", "HHsize", ...) as the observed variable (X) a Ridge regressor model ( Y ~ A+X ) was able to explain 15% of the variance
+
+2. Residual model with LLM-extracted proxy confounders (r ~ X+U) explain none of the remaining variance after accounting for (A,X).
+
+3. Using the refit model (Y ~ A+U+X) performance degrades further.
+
+
+Please let me know if the process I used matches what you suggested in your email, or there's something you need me to try before our meeting.
+I am currently reading the paper by Imai et al to understant how they used GenAI representations for this and if that can be helpful here.

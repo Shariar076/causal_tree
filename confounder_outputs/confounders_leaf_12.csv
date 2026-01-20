@@ -1,0 +1,2 @@
+Leaf_ID,variable,final_label,score,smd,assoc_outcome,llm_vote,evidence_strength,rationale,passages
+12,neuro,confounder,0.4631598394164983,0.1447604120017913,0.04997478086348532,1.0,1.0,"Neurological score (neuro) is a common cause of both treatment and the outcome, as it is associated with the treatment and the outcome.","[{'id': '12', 'text': 'neuro > 1.775'}]"
